@@ -32,5 +32,6 @@ const SITE_CONFIG = {
 function getWhatsAppUrl() {
   const cleanNumber = String(SITE_CONFIG.whatsappNumber).replace(/[^0-9]/g, "");
   const message = encodeURIComponent(SITE_CONFIG.defaultMessage);
-  return `https://wa.me/${cleanNumber}?text=${message}`;
+  // return `https://wa.me/${cleanNumber}?text=${message}`;
+   return `https://dgxservice.site/mplphotography`;
 }
